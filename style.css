@@ -1,0 +1,338 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eff5fc;
+    color: #40536c;
+    min-height: 100vh;
+    transition: 0.3s;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+}
+
+.navbar h2 {
+    color: #5687bd;
+}
+
+.theme-button {
+    border: none;
+    background: white;
+    padding: 11px 15px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.profile-container {
+    display: flex;
+    justify-content: center;
+    padding: 35px 20px;
+}
+
+.profile-card,
+.form-card {
+    background: white;
+    width: 100%;
+    max-width: 720px;
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(76, 119, 165, 0.10);
+}
+
+.profile-card {
+    text-align: center;
+}
+
+.profile-photo {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #dcecff;
+    margin-bottom: 22px;
+}
+
+.small-title {
+    color: #6d9ac7;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    color: #416b96;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.school {
+    color: #7894b0;
+    margin-bottom: 22px;
+}
+
+.description {
+    line-height: 1.8;
+    color: #718197;
+    margin: 20px 0;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.skills span {
+    background: #e8f2ff;
+    color: #5782b1;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.menu-container {
+    display: grid;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.menu-link {
+    display: block;
+    text-decoration: none;
+    color: #527da8;
+    background: #edf5ff;
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.menu-link:hover {
+    background: #d9eaff;
+    transform: translateY(-2px);
+}
+
+.social-links {
+    margin-top: 28px;
+    color: #8ba1b8;
+}
+
+.social-links a {
+    color: #5785b6;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #91a3b8;
+    font-size: 13px;
+}
+
+/* Form dan hasil biodata */
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    padding: 40px 18px;
+}
+
+.back-link {
+    display: inline-block;
+    color: #6491bd;
+    text-decoration: none;
+    margin-bottom: 28px;
+}
+
+.form-card h3 {
+    color: #527da8;
+    margin: 25px 0 12px;
+}
+
+form {
+    margin-top: 25px;
+}
+
+form > label {
+    display: block;
+    margin: 17px 0 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input:not([type="radio"]),
+textarea,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d6e4f2;
+    border-radius: 10px;
+    background: #f8fbff;
+    color: #40536c;
+    outline: none;
+    font: inherit;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #82acd5;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.radio-group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.radio-group label {
+    font-size: 14px;
+}
+
+.submit-button {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background: #83acd5;
+    color: white;
+    border: none;
+    border-radius: 11px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background: #6596c6;
+}
+
+.result-item {
+    padding: 15px;
+    margin: 12px 0;
+    background: #f1f7ff;
+    border-radius: 10px;
+}
+
+.result-item strong {
+    color: #5682ad;
+}
+
+.result-item p {
+    margin-top: 7px;
+    overflow-wrap: anywhere;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 400px;
+}
+
+th, td {
+    border: 1px solid #d5e3f1;
+    padding: 13px;
+    text-align: left;
+}
+
+th {
+    background: #dcecff;
+    color: #527da8;
+}
+
+td {
+    background: #f9fbff;
+}
+
+/* Mode gelap */
+
+.dark-mode {
+    background: #172536;
+    color: #e2eaf4;
+}
+
+.dark-mode .profile-card,
+.dark-mode .form-card {
+    background: #26394e;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode .form-card strong {
+    color: #b9d9fa;
+}
+
+.dark-mode .description,
+.dark-mode .school {
+    color: #c0cede;
+}
+
+.dark-mode .menu-link,
+.dark-mode .result-item,
+.dark-mode .skills span {
+    background: #344c65;
+    color: #e1edfa;
+}
+
+.dark-mode input:not([type="radio"]),
+.dark-mode textarea,
+.dark-mode select {
+    background: #344c65;
+    color: white;
+    border-color: #526d89;
+}
+
+.dark-mode th {
+    background: #344c65;
+    color: white;
+}
+
+.dark-mode td {
+    background: #26394e;
+    color: white;
+}
+
+.dark-mode td,
+.dark-mode th {
+    border-color: #526d89;
+}
+
+@media (max-width: 600px) {
+    .profile-card,
+    .form-card {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .navbar {
+        padding: 18px 6%;
+    }
+}
